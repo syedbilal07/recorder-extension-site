@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reframe.koderskube.com/sitemap-index.xml
